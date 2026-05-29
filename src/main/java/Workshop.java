@@ -7,9 +7,7 @@ public class Workshop {
 
     // Método que suma dos números enteros
     public int sumarDosNumeros(int a, int b) {
-        a = 5 ;
-        b = 6 ;
-        return a+b;
+        return a + b;
     }
 
     // Método que encuentra el mayor de tres números enteros
